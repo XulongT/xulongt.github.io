@@ -32,8 +32,9 @@
 
           <div class="paper-box-text">
             <h3 class="paper-box-title">
-              {% if publication.paper_url %}
-                <a href="{{ publication.paper_url }}" target="_blank" rel="noopener">{{ publication.title }}</a>
+              {% assign title_url = publication.title_url | default: publication.paper_url %}
+              {% if title_url %}
+                <a href="{{ title_url }}" target="_blank" rel="noopener">{{ publication.title }}</a>
               {% else %}
                 {{ publication.title }}
               {% endif %}
