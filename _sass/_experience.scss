@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Work experience
+   Work experience and education
    ========================================================================== */
 
 .work-experience {
@@ -69,6 +69,24 @@
   font-style: italic;
 }
 
+.education-list {
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.education-list > li {
+  margin: 0;
+}
+
+.education-logo {
+  grid-area: logo;
+  justify-self: center;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
 @media (max-width: $small) {
   .experience-item {
     grid-template-columns: 4.5rem minmax(0, 1fr) max-content;
@@ -80,5 +98,21 @@
 
   .experience-company {
     align-self: center;
+  }
+
+  .education-list .experience-item {
+    grid-template-columns: 44px minmax(0, 1fr);
+    grid-template-areas:
+      "logo company"
+      "logo role"
+      ".    meta";
+    gap: 0.15rem 0.65rem;
+  }
+
+  .education-list .experience-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 0.75rem;
+    text-align: left;
   }
 }

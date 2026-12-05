@@ -34,8 +34,8 @@
       - { time: 20.333, text: "来一段凌厉的咏春，像张晋那样。\nShow me sharp Wing Chun, Max Zhang style." }
 
 - title: "EmBoDi: Embodied Director for Immersive XR Production"
-  category: "Interactive Systems"
-  authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
+  category: "Human-Centered AI"
+  authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Difan Jia, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
   venue: "SIGGRAPH"
   year: 2027
   status: "Under Review"
@@ -45,7 +45,7 @@
   code_url: "https://github.com/XulongT/EmboDi"
 
 - title: "R³Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training"
-  category: "Interactive Systems"
+  category: "Human-Centered AI"
   title_url: "https://xulongt.github.io/r3coach-project-page/"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, and Rawan Alghofaili"
   venue: "IEEE TVCG"
@@ -58,7 +58,7 @@
   code_url: "https://github.com/XulongT/R3Coach"
 
 - title: "InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents"
-  category: "Interactive Systems"
+  category: "Human-Centered AI"
   demo: "intercoach"
   demo_caption:
     text: "Multi-Agent Interactive Motor Skill Training"
@@ -72,7 +72,7 @@
   code_url: "https://github.com/XulongT/InterCoach"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
-  category: "Interactive Systems"
+  category: "Human-Centered AI"
   demo: "customdance"
   demo_caption:
     text: "Human-in-the-Loop RAG for Customized Choreography"
@@ -131,7 +131,7 @@
   code_url: "https://github.com/AMAP-ML/MACE-Dance"
 
 - title: "Personalized Dance Synthesis Based on Physical and Cognitive Intensities"
-  category: "Interactive Systems"
+  category: "Human-Centered AI"
   selected: false
   authors: "<strong>Xulong Tang</strong>, Eun Yeo, Ruiyu Mao, Xiaohu Guo, Rawan Alghofaili"
   venue: "IEEE VR"

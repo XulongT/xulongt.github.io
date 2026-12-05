@@ -1,0 +1,21 @@
+- school: "The University of Texas at Dallas"
+  url: "https://www.utdallas.edu/"
+  # Official mark: https://utdallas.edu/wp-content/themes/oberon/images/favicon/favicon-96x96.png
+  logo: "/images/education/ut-dallas.png"
+  location: "Richardson, Texas"
+  programs:
+    - degree: "PhD in Computer Science"
+      start: "2024-01"
+    - degree: "Master of Computer Science"
+      start: "2023-09"
+      end: "2024-01"
+
+- school: "Xidian University"
+  url: "https://en.xidian.edu.cn/"
+  # The official favicon is a 300 px PNG: https://www.xidian.edu.cn/favicon.ico
+  logo: "/images/education/xidian.png"
+  location: "Xi'an, China"
+  programs:
+    - degree: "B.Eng. in Intelligent Science and Technology"
+      start: "2018-09"
+      end: "2022-06"

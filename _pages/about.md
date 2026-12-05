@@ -20,7 +20,7 @@ redirect_from:
 # 🐲 About Xulong
 Hello! I'm Xulong Tang, you can call me Ben!
 
-I am a 4th-year PhD student in the Department of Computer Science at The University of Texas at Dallas (UTD). My research is primarily advised by **Professor [Rawan Alghofaili](https://rawanmg.com/)** and co-advised by **Professor [Balakrishnan Prabhakaran](https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran)**.
+I am a third-year PhD student in the Department of Computer Science at The University of Texas at Dallas (UTD). My research is primarily advised by **Professor [Rawan Alghofaili](https://rawanmg.com/)** and co-advised by **Professor [Balakrishnan Prabhakaran](https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran)**.
 
 I expect to receive my PhD in 2027.12 and am seeking **Research Intern (Summer 2027) and Postdoc opportunities**. Please don't hesitate to [reach out](mailto:{{ site.author.email }})!
 
@@ -49,9 +49,8 @@ Beyond research, I am also a game developer and a Popping dancer.
 </div>
 
 # 📖 Education
-- *2024.01 - present*, PhD in Computer Science, The University of Texas at Dallas, Richardson, Texas
-- *2023.09 - 2024.01*, Master of Computer Science, The University of Texas at Dallas, Richardson, Texas
-- *2018.09 - 2022.06*, Undergraduate, Xidian University, Xi'an, China
+
+{% include education.html %}
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 **[InterCoach](https://xulongt.github.io/intercoach-project-page/)** was conditionally accepted to IEEE VR 2027.

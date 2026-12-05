@@ -1,0 +1,16 @@
+<ul class="education-list" role="list">
+  {% for institution in site.data.education %}
+    {% for program in institution.programs %}
+      <li class="experience-item">
+        <img class="education-logo" src="{{ institution.logo | relative_url | escape }}"
+             alt="" width="44" height="44">
+        <p class="experience-company"><strong><a href="{{ institution.url | escape }}">{{ institution.school | escape }}</a></strong></p>
+        <p class="experience-role">{{ program.degree | escape }}</p>
+        <div class="experience-meta">
+          <p class="experience-date"><time datetime="{{ program.start }}">{{ program.start | replace: '-', '.' }}</time> - {% if program.end %}<time datetime="{{ program.end }}">{{ program.end | replace: '-', '.' }}</time>{% else %}present{% endif %}</p>
+          <p>{{ institution.location | escape }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  {% endfor %}
+</ul>
