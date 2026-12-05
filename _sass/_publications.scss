@@ -30,6 +30,14 @@
     cursor: pointer;
   }
 
+  @media (max-width: $small) {
+    .publication-tabs button {
+      flex: 1 1 0;
+      padding-inline: 0.25rem;
+      font-size: 0.9em;
+    }
+  }
+
   .publication-tabs button[aria-selected="true"] {
     border-bottom-color: $link-color;
     color: $link-color;
@@ -90,6 +98,87 @@
     font-weight: 600;
     line-height: 1.2;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.14);
+  }
+
+  .demo-preview {
+    display: grid;
+    gap: 0.35rem;
+    min-width: 0;
+  }
+
+  .demo-preview--compact {
+    max-width: 400px;
+  }
+
+  .demo-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .demo-toggle {
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background-color: #163a70;
+    color: #fff;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+
+  .demo-toggle:hover {
+    background-color: $link-color;
+  }
+
+  .demo-toggle:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 2px;
+  }
+
+  .demo-toggle .fa-play {
+    transform: translateX(1px);
+  }
+
+  @media (pointer: coarse) {
+    .demo-toggle {
+      width: 44px;
+      height: 44px;
+    }
+  }
+
+  .demo-media {
+    display: block;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .demo-toggle[hidden],
+  .demo-media[hidden] {
+    display: none;
+  }
+
+  .demo-caption {
+    margin: 0.3rem 0 0;
+    color: $dark-gray;
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  .demo-caption-text {
+    white-space: pre-line;
+  }
+
+  .demo-caption--timed {
+    min-height: 2.7em;
   }
 
   .paper-demo {

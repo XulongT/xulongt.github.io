@@ -1,0 +1,33 @@
+{% assign demo_paper = include.publication %}
+{% assign demo_base = '/assets/publication-demos/' | append: demo_paper.demo %}
+{% assign video_src = demo_base | append: '.mp4' | relative_url %}
+{% assign demo_name = demo_paper.title | split: ':' | first | append: ' demo' %}
+{% assign caption = demo_paper.demo_caption %}
+<div class="demo-preview{% if include.compact %} demo-preview--compact{% endif %}" data-demo-player>
+  <div class="demo-heading">
+    <strong class="{% if include.compact %}other-publication-venue{% else %}badge{% endif %}">{% include publication-venue.html publication=demo_paper %}</strong>
+    <button class="demo-toggle" type="button" hidden
+            aria-controls="demo-{{ demo_paper.demo }}" {% if include.compact %}aria-expanded="false"{% endif %}
+            aria-label="Play {{ demo_name | escape }}" title="Play {{ demo_name | escape }}">
+      <i class="fas fa-play" aria-hidden="true"></i>
+    </button>
+  </div>
+  <figure class="demo-media" id="demo-{{ demo_paper.demo }}"{% if include.compact %} hidden{% endif %}>
+    <video class="paper-demo" controls playsinline preload="none"
+           poster="{{ demo_base | append: '.webp' | relative_url }}"
+           aria-label="{{ demo_name | escape }}"{% if caption.text %} aria-describedby="caption-{{ demo_paper.demo }}"{% endif %}>
+      <source src="{{ video_src }}" type="video/mp4">
+      <a href="{{ video_src }}">Watch the demo video</a>
+    </video>
+    {% if caption.text %}
+      <figcaption class="demo-caption{% if caption.cues %} demo-caption--timed{% endif %}" id="caption-{{ demo_paper.demo }}">
+        {% case caption.icon %}
+          {% when 'music' %}<span aria-hidden="true">♪</span>
+          {% when 'speech' %}<i class="fas fa-volume-up" aria-hidden="true"></i>
+        {% endcase %}
+        <span class="demo-caption-text"{% if caption.cues %} data-demo-cues="{{ caption.cues | jsonify | escape }}"{% endif %}>{{ caption.text | escape }}</span>
+        {% if caption.label %}<span>· {{ caption.label | escape }}</span>{% endif %}
+      </figcaption>
+    {% endif %}
+  </figure>
+</div>

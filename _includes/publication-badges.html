@@ -1,5 +1,9 @@
 {% assign publication = include.publication %}
-{% if publication.paper_url or publication.project_url or publication.code_url or publication.huggingface_url or publication.dataset_url %}
+{% assign compact_demo_url = nil %}
+{% if publication.selected == false and publication.demo %}
+  {% assign compact_demo_url = '/assets/publication-demos/' | append: publication.demo | append: '.mp4' | relative_url %}
+{% endif %}
+{% if publication.paper_url or publication.project_url or publication.code_url or publication.huggingface_url or publication.dataset_url or compact_demo_url %}
   <div class="publication-badges">
     {% if publication.paper_url %}
       <a href="{{ publication.paper_url }}" target="_blank" rel="noopener">
@@ -14,6 +18,11 @@
     {% if publication.code_url %}
       <a href="{{ publication.code_url }}" target="_blank" rel="noopener">
         <img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code">
+      </a>
+    {% endif %}
+    {% if compact_demo_url %}
+      <a href="{{ compact_demo_url }}" target="_blank" rel="noopener">
+        <img src="https://img.shields.io/badge/Demo-Video-496556?style=flat-square" alt="Demo video">
       </a>
     {% endif %}
     {% if publication.huggingface_url %}

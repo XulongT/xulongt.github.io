@@ -1,0 +1,7 @@
+# Names match publications.yml. IDs are used in bookmarked tab URLs.
+- name: "3D Motion Generation"
+  id: "3d-avatar"
+- name: "Interactive Systems"
+  id: "interactive-avatar"
+- name: "2D Video Generation"
+  id: "2d-avatar"

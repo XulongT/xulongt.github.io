@@ -2,49 +2,66 @@
 # A demo uses assets/publication-demos/<demo>.mp4 and the matching .webp poster.
 # The original clips and posters are from Sun-Happy-YKX/yangkaixing.github.io
 # (da538ebd9117843a07d7737550d08f90f8a0086a, assets/publication-videos/).
+# The 3D and 2D demo captions, labels and timed cues match that homepage at 1678884414629a0884690c2d178537740a374b6a.
 # An image, when provided, remains available as an overview.
 
 - title: "FlashMotion: Ultra-Fast Long-Term 3D Motion Generation"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   authors: "Kaixing Yang, <strong>Xulong Tang</strong><sup>‡</sup>, Ronghui Li, Xiangyue Zhang, Ziqiao Peng, Mingshuang Luo, Chenxi Zhao, Haoyu Wu, Ju Fan, Hongyan Liu, Puwei Wang, Zijiao Zeng, Jun He"
   venue: "TPAMI"
   status: "Under Review"
   demo: "flashmotion"
+  demo_caption:
+    text: "3D motion for real-time applications"
+    cues:
+      - { time: 8, text: "One architecture supports 3 tasks" }
   paper_url: "https://arxiv.org/abs/2611.13626"
   project_url: "https://sun-happy-ykx.github.io/FlashMotion-Project/"
   code_url: "https://github.com/Sun-Happy-YKX/FlashMotion"
 
 - title: "StreamMotusIEG: Streaming Text-to-Motion Generation with Interactivity, Expressiveness, and Granularity"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   authors: "Kaixing Yang, Mingshuang Luo, Ronghui Li, Xiangyue Zhang, <strong>Xulong Tang</strong>, Xukun Zhou, Zijiao Zeng"
   venue: "SIGGRAPH"
   year: 2027
   status: "Under Review"
   demo: "streammotusieg"
+  demo_caption:
+    text: "模仿李小龙，腾空侧踢，稳稳落地。\nBruce Lee flying side kick. Stick the landing."
+    icon: "speech"
+    cues:
+      - { time: 8.75, text: "像托尼·贾一样，来几下有力的肘击。\nLike Tony Jaa. Throw a few hard elbows." }
+      - { time: 20.333, text: "来一段凌厉的咏春，像张晋那样。\nShow me sharp Wing Chun, Max Zhang style." }
 
 - title: "EmBoDi: Embodied Director for Immersive XR Production"
-  category: "Interactive Avatar"
+  category: "Interactive Systems"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
   venue: "SIGGRAPH"
   year: 2027
   status: "Under Review"
   demo: "embodi"
+  demo_caption:
+    text: "Multi-Agent In-Situ Directing in Mixed Reality(XR)"
   code_url: "https://github.com/XulongT/EmboDi"
 
 - title: "R³Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training"
-  category: "Interactive Avatar"
+  category: "Interactive Systems"
   title_url: "https://xulongt.github.io/r3coach-project-page/"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, and Rawan Alghofaili"
   venue: "IEEE TVCG"
   status: "Under Review"
   demo: "r3coach"
+  demo_caption:
+    text: "Multi-Agent In-Situ Fitness Training"
   image: "/images/publications/R3Coach.webp"
   project_url: "https://xulongt.github.io/r3coach-project-page/"
   code_url: "https://github.com/XulongT/R3Coach"
 
 - title: "InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents"
-  category: "Interactive Avatar"
+  category: "Interactive Systems"
   demo: "intercoach"
+  demo_caption:
+    text: "Multi-Agent Interactive Motor Skill Training"
   status: "Conditionally Accepted"
   title_url: "https://xulongt.github.io/intercoach-project-page/"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Difan Jia, Balakrishnan Prabhakaran, and Rawan Alghofaili"
@@ -55,8 +72,10 @@
   code_url: "https://github.com/XulongT/InterCoach"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
-  category: "Interactive Avatar"
+  category: "Interactive Systems"
   demo: "customdance"
+  demo_caption:
+    text: "Human-in-the-Loop RAG for Customized Choreography"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
   venue: "SIGGRAPH Asia"
   year: 2026
@@ -66,8 +85,11 @@
   code_url: "https://github.com/XulongT/CustomDance"
 
 - title: "FlowerDance: MeanFlow for Efficient and Refined 3D Dance Generation"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   demo: "flowerdance"
+  demo_caption:
+    text: "Over 4× baseline FPS · Expressive 3D dance"
+    icon: "music"
   authors: "Kaixing Yang&#42;, <strong>Xulong Tang</strong>&#42;, Ziqiao Peng, Xiangyue Zhang, Chubin Chen, Xukun Zhou, Puwei Wang, Hongyan Liu, Jun He"
   venue: "ECCV"
   year: 2026
@@ -78,8 +100,13 @@
   huggingface_url: "https://huggingface.co/xlt99/FlowerDance"
 
 - title: "OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data"
-  category: "2D Avatar"
+  category: "2D Video Generation"
   demo: "omnidance"
+  demo_caption:
+    text: "Same music · Different images"
+    icon: "music"
+    cues:
+      - { time: 8, text: "Same image · Different music" }
   authors: "Kaixing Yang, Jiashu Zhu, <strong>Xulong Tang</strong>, Ziqiao Peng, Xiangyue Zhang, Chubin Chen, Puwei Wang, Jiahong Wu, Xiangxiang Chu, Hongyan Liu, Jun He"
   venue: "ECCV"
   year: 2026
@@ -90,8 +117,11 @@
   code_url: "https://github.com/AMAP-ML/OmniDance"
 
 - title: "MACE-Dance: Motion-Appearance Cascaded Experts for Music-Driven Dance Video Generation"
-  category: "2D Avatar"
+  category: "2D Video Generation"
   demo: "mace-dance"
+  demo_caption:
+    text: "Music-driven dance across diverse genres"
+    icon: "music"
   authors: "Kaixing Yang, Jiashu Zhu, <strong>Xulong Tang</strong>, Ziqiao Peng, Xiangyue Zhang, Puwei Wang, Jiahong Wu, Xiangxiang Chu, Hongyan Liu, Jun He"
   venue: "SIGGRAPH"
   year: 2026
@@ -101,7 +131,7 @@
   code_url: "https://github.com/AMAP-ML/MACE-Dance"
 
 - title: "Personalized Dance Synthesis Based on Physical and Cognitive Intensities"
-  category: "Interactive Avatar"
+  category: "Interactive Systems"
   selected: false
   authors: "<strong>Xulong Tang</strong>, Eun Yeo, Ruiyu Mao, Xiaohu Guo, Rawan Alghofaili"
   venue: "IEEE VR"
@@ -112,7 +142,7 @@
   code_url:
 
 - title: "CoheDancers: Interactive Group Dance Generation via Music-Driven Coherence Decomposition"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   selected: false
   authors: "Kaixing Yang&#42;, <strong>Xulong Tang</strong>&#42;, Haoyu Wu, Qinliang Xue, Biao Qin, Hongyan Liu, Zhaoxin Fan"
   venue: "ACM MM"
@@ -125,7 +155,7 @@
   dataset_url: "https://drive.google.com/file/d/14GJ-TKEw8q1aU7pcS3C0Ym6TSs2LvZOo/view"
 
 - title: "MATHDance: Mamba-Transformer Architecture with Uniform Tokenization for High-Quality 3D Dance Generation"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   authors: "Kaixing Yang&#42;, <strong>Xulong Tang</strong>&#42;, Ziqiao Peng, Yuxuan Hu, Xiangyue Zhang, Puwei Wang, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ACM MM"
   track: "HUMA Workshop"
@@ -137,7 +167,7 @@
   code_url:
 
 - title: "BiTDiff: Fine-Grained 3D Conducting Motion Generation via BiMamba-Transformer Diffusion"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   authors: "Tianzhi Jia, Kaixing Yang, Xiaole Yang, <strong>Xulong Tang</strong>, Ke Qiu, Shikui Wei, Yao Zhao"
   venue: "Neurocomputing"
   status: "Under Review"
@@ -147,7 +177,7 @@
   dataset_label: "CM-Data"
 
 - title: "TokenDance: Token-to-Token Music-to-Dance Generation with Bidirectional Mamba"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   authors: "Ziyue Yang, Kaixing Yang, <strong>Xulong Tang</strong>"
   venue: "CVPR Workshop"
   year: 2026
@@ -158,8 +188,12 @@
   code_url:
 
 - title: "MEGADance: Mixture-of-Experts Architecture for Genre-Aware 3D Dance Generation"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   demo: "megadance"
+  demo_caption:
+    text: "Same track · 4 dance genres"
+    icon: "music"
+    label: "Genre Controllability"
   authors: "Kaixing Yang&#42;, <strong>Xulong Tang</strong>&#42;, Ziqiao Peng, Yuxuan Hu, Jun He, Hongyan Liu"
   venue: "NeurIPS"
   year: 2025
@@ -169,7 +203,7 @@
   code_url: "https://github.com/XulongT/MEGADance"
 
 - title: "CoDancers: Music-Driven Coherent Group Dance Generation with Choreographic Unit"
-  category: "3D Avatar"
+  category: "3D Motion Generation"
   authors: "Kaixing Yang&#42;, <strong>Xulong Tang</strong>&#42;, Ran Diao, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ICMR"
   year: 2024
@@ -180,8 +214,12 @@
   code_url: "https://github.com/XulongT/CoDancers"
 
 - title: "BeatDance: A Beat-Based Model-Agnostic Contrastive Learning Framework for Music-Dance Retrieval"
-  category: "2D Avatar"
+  category: "3D Motion Generation"
+  selected: false
   demo: "beatdance"
+  demo_caption:
+    text: "Top 3 dance matches for the input track"
+    icon: "music"
   authors: "Kaixing Yang, Xukun Zhou, <strong>Xulong Tang</strong>, Ran Diao, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ICMR"
   year: 2024

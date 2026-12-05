@@ -20,7 +20,7 @@ redirect_from:
 # 🐲 About Xulong
 Hello! I'm Xulong Tang, you can call me Ben!
 
-I am a third-year PhD student in the Department of Computer Science at The University of Texas at Dallas(UTD). My research is primarily advised by **Professor [Rawan Alghofaili](https://rawanmg.com/)** and co-advised by **Professor [Balakrishnan Prabhakaran](https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran)**.
+I am a 4th-year PhD student in the Department of Computer Science at The University of Texas at Dallas (UTD). My research is primarily advised by **Professor [Rawan Alghofaili](https://rawanmg.com/)** and co-advised by **Professor [Balakrishnan Prabhakaran](https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran)**.
 
 
 **Research Interests**: 
@@ -30,6 +30,29 @@ I am a third-year PhD student in the Department of Computer Science at The Unive
 - Extended Reality
 
 Beyond research, I am also a game developer and a Popping dancer.
+
+I am actively seeking **research internship opportunities for Summer 2027**. Please don't hesitate to [reach out](mailto:{{ site.author.email }})!
+
+# 💻 Work Experience
+
+<div class="work-experience">
+  <article class="experience-item">
+    <a class="experience-logo" href="https://ai.sony/" target="_blank" rel="noopener" aria-label="Sony AI homepage">
+      <img src="{{ '/images/sony-ai-logo.png' | relative_url }}" alt="Sony AI logo" width="3804" height="1643">
+    </a>
+    <p class="experience-company"><strong><a href="https://ai.sony/" target="_blank" rel="noopener">Sony AI</a></strong></p>
+    <p class="experience-role">Research Intern on Generative and Protective AI for Content Creation (<a href="https://sony.github.io/creativeai/" target="_blank" rel="noopener">Creative AI Lab</a>)</p>
+    <div class="experience-meta">
+      <p class="experience-date"><time datetime="2026-10">2026.10</time> - Present</p>
+      <p>USA</p>
+    </div>
+  </article>
+</div>
+
+# 📖 Education
+- *2024.01 - present*, PhD in Computer Science, The University of Texas at Dallas, Richardson, Texas
+- *2023.09 - 2024.01*, Master of Computer Science, The University of Texas at Dallas, Richardson, Texas
+- *2018.09 - 2022.06*, Undergraduate, Xidian University, Xi'an, China
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 **[InterCoach](https://xulongt.github.io/intercoach-project-page/)** was conditionally accepted to IEEE VR 2027.
@@ -58,26 +81,6 @@ Maintain publications in /_data/publications.yml.
 This section is rendered by /_includes/publications.html.
 {% endcomment %}
 {% include publications.html %}
-
-# 💻 Work Experience
-
-<div class="work-experience">
-  <article class="experience-item">
-    <a class="experience-logo" href="https://sony.github.io/creativeai/" target="_blank" rel="noopener" aria-label="Sony AI Creative AI Lab">
-      <img src="/images/sony-ai-logo.png" alt="Sony AI logo">
-    </a>
-    <div class="experience-details">
-      <p class="experience-role"><strong>Sony AI</strong>, Research Intern</p>
-      <p class="experience-date"><em>2026.10 - Present</em></p>
-      <p class="experience-team"><a href="https://sony.github.io/creativeai/" target="_blank" rel="noopener">Creative AI Lab</a> · USA</p>
-    </div>
-  </article>
-</div>
-
-# 📖 Education
-- *2024.01 - present*, PhD in Computer Science, The University of Texas at Dallas, Richardson, Texas
-- *2023.09 - 2024.01*, Master of Computer Science, The University of Texas at Dallas, Richardson, Texas
-- *2018.09 - 2022.06*, Undergraduate, Xidian University, Xi'an, China
 
 # 💼 Professional Experience
 

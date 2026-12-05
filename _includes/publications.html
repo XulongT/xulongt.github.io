@@ -1,28 +1,27 @@
 {% assign publication_catalog = include.publications | default: site.data.publications %}
 {% assign under_review = publication_catalog | where: 'status', 'Under Review' %}
 {% assign ordered_publications = publication_catalog | where_exp: 'paper', 'paper.status != "Under Review"' | concat: under_review %}
-{% assign categories = 'Interactive Avatar|3D Avatar|2D Avatar' | split: '|' %}
+{% assign categories = site.data.publication_categories %}
 <div class="publications-section" data-publication-tabs>
   <div class="publication-tabs" role="tablist" aria-label="Publication categories" hidden>
     {% for category in categories %}
-      {% assign slug = category | slugify %}
-      <button type="button" role="tab" id="tab-{{ slug }}" aria-controls="publications-{{ slug }}">{{ category }}</button>
+      <button type="button" role="tab" id="tab-{{ category.id }}" aria-controls="publications-{{ category.id }}">{{ category.name | escape }}</button>
     {% endfor %}
   </div>
 
   {% for category in categories %}
-    {% assign slug = category | slugify %}
-    {% assign entries = ordered_publications | where: 'category', category %}
+    {% assign slug = category.id %}
+    {% assign entries = ordered_publications | where: 'category', category.name %}
     {% assign others = entries | where: 'selected', false %}
     <section class="publication-panel" id="publications-{{ slug }}" aria-labelledby="heading-{{ slug }}">
-      <h2 id="heading-{{ slug }}" class="publication-category-heading">{{ category }}</h2>
+      <h2 id="heading-{{ slug }}" class="publication-category-heading">{{ category.name | escape }}</h2>
       {% for publication in entries %}
         {% unless publication.selected == false %}
           {% include publication-card.html publication=publication %}
         {% endunless %}
       {% endfor %}
       {% if others.size > 0 %}
-        {% comment %}The original #other-publications bookmark points to the 3D Avatar list.{% endcomment %}
+        {% comment %}The original #other-publications bookmark points to the 3D motion list.{% endcomment %}
         <h3 class="publication-others-heading" id="other-publications{% unless slug == '3d-avatar' %}-{{ slug }}{% endunless %}">Other Publications</h3>
         {% include other-publications.html publications=others %}
       {% endif %}
@@ -30,3 +29,4 @@
   {% endfor %}
 </div>
 <script src="{{ '/assets/js/publication-tabs.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/publication-demos.js' | relative_url }}" defer></script>
