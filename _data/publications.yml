@@ -7,11 +7,12 @@
 # The image badge is rendered from `venue` + `year`.
 
 - title: "InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents"
-  title_url: "https://xulongt.github.io/"
+  title_url: "https://xulongt.github.io/intercoach-project-page/"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Difan Jia, Balakrishnan Prabhakaran, and Rawan Alghofaili"
   venue: "IEEE VR"
   year: 2027
   image: "/images/publications/InterCoach.webp"
+  project_url: "https://xulongt.github.io/intercoach-project-page/"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
