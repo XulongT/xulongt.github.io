@@ -14,6 +14,14 @@
   image: "/images/publications/InterCoach.webp"
   project_url: "https://xulongt.github.io/intercoach-project-page/"
 
+- title: "R³Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training"
+  title_url: "https://xulongt.github.io/r3coach-project-page/"
+  authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, and Rawan Alghofaili"
+  venue: "IEEE TVCG · Under Review"
+  image: "/images/publications/R3Coach.webp"
+  project_url: "https://xulongt.github.io/r3coach-project-page/"
+  code_url: "https://github.com/XulongT/R3Coach"
+
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
   venue: "SIGGRAPH Asia"
