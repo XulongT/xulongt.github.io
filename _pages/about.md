@@ -20,7 +20,7 @@ redirect_from:
 # 🐲 About Xulong
 Hello! I'm Xulong Tang, you can call me Ben!
 
-I am a 4th-year PhD student in the Department of Computer Science at The University of Texas at Dallas (UTD). My research is primarily advised by **Professor [Rawan Alghofaili](https://rawanmg.com/)** and co-advised by **Professor [Balakrishnan Prabhakaran](https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran)**.
+I am a 4th-year PhD student in the Department of Computer Science at The University of Texas at Dallas (UTD). I expect to graduate in December 2027. My research is primarily advised by **Professor [Rawan Alghofaili](https://rawanmg.com/)** and co-advised by **Professor [Balakrishnan Prabhakaran](https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran)**.
 
 
 **Research Interests**: 
@@ -31,7 +31,7 @@ I am a 4th-year PhD student in the Department of Computer Science at The Univers
 
 Beyond research, I am also a game developer and a Popping dancer.
 
-I am actively seeking **research internship opportunities for Summer 2027**. Please don't hesitate to [reach out](mailto:{{ site.author.email }})!
+I am actively seeking **Research Intern/Postdoc opportunities** (Summer 2027 internships and postdocs after graduation). Please don't hesitate to [reach out](mailto:{{ site.author.email }})!
 
 # 💻 Work Experience
 
