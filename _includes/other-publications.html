@@ -3,20 +3,14 @@
   <div class="other-publications">
     {% for publication in publications %}
       {% if publication.selected == false %}
-        {% assign venue_text = publication.venue | default: "" | strip %}
-        {% if publication.year %}
-          {% if venue_text != "" %}
-            {% assign venue_text = venue_text | append: " " %}
-          {% endif %}
-          {% assign venue_text = venue_text | append: publication.year %}
-        {% endif %}
+        {% assign title_url = publication.title_url | default: publication.paper_url | default: publication.project_url %}
         {% capture authors_html %}{{ publication.authors | markdownify }}{% endcapture %}
 
         <article class="other-publication">
           <div class="other-publication-header">
             <h3 class="other-publication-title">
-              {% if publication.paper_url %}
-                <a href="{{ publication.paper_url }}" target="_blank" rel="noopener">{{ publication.title }}</a>
+              {% if title_url %}
+                <a href="{{ title_url }}" target="_blank" rel="noopener">{{ publication.title }}</a>
               {% else %}
                 {{ publication.title }}
               {% endif %}
@@ -25,7 +19,7 @@
           </div>
 
           <p class="other-publication-authors">{{ authors_html | strip | replace: "<p>", "" | replace: "</p>", "" }}</p>
-          <p class="other-publication-venue">{{ venue_text }}</p>
+          <p class="other-publication-venue"><strong>{% include publication-venue.html publication=publication %}</strong></p>
         </article>
       {% endif %}
     {% endfor %}

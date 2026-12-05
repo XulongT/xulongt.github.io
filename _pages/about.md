@@ -33,6 +33,7 @@ Beyond research, I am also a game developer and a Popping dancer.
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 **[InterCoach](https://xulongt.github.io/intercoach-project-page/)** was conditionally accepted to IEEE VR 2027.
+- *2026.11*: &nbsp;🏆🏆 **[MATHDance](https://arxiv.org/abs/2505.14222)** won the ***Best Paper Award*** at the [ACM MM 2026 HUMA Workshop](https://huma2026.github.io/).
 - *2026.10*: &nbsp;🔬🔬 I joined Sony's **[Creative AI Lab](https://sony.github.io/creativeai/)** as a Research Intern, working with **[Dongseok Shim](https://dsshim0125.github.io/)** and **[Takashi Shibuya](https://yahshibu.github.io/)**.
 - *2026.08*: &nbsp;🎉🎉 **[MATHDance](https://arxiv.org/abs/2505.14222)** was accepted at ACM Multimedia Workshop 2026.
 - *2026.07*: &nbsp;🎉🎉 **[CustomDance](https://xulongt.github.io/customdance-project-page/)** was accepted to SIGGRAPH Asia 2026.
@@ -45,19 +46,18 @@ Beyond research, I am also a game developer and a Popping dancer.
 - *2024.06*: &nbsp;🎉🎉 **[CoDancers](https://dl.acm.org/doi/epdf/10.1145/3652583.3657998)** and **[BeatDance](https://dl.acm.org/doi/epdf/10.1145/3652583.3658045)** were accepted at ICMR 2024.
 - *2024.01*: &nbsp;🎓🎓 Started my PhD at The University of Texas at Dallas.
 
+<span class="anchor" id="publications"></span>
+
 # 📝 Selected Publications
 
-\* denotes equal contribution.
+\* denotes equal contribution. &ensp; ‡ Project Leader
+{: .publication-legend}
 
 {% comment %}
 Maintain publications in /_data/publications.yml.
 This section is rendered by /_includes/publications.html.
 {% endcomment %}
 {% include publications.html %}
-
-## Other Publications
-
-{% include other-publications.html %}
 
 # 💻 Work Experience
 

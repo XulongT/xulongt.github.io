@@ -1,0 +1,30 @@
+{% assign publication = include.publication %}
+{% assign title_url = publication.title_url | default: publication.paper_url | default: publication.project_url %}
+<article class="paper-box">
+  <div class="paper-box-image">
+    <div class="paper-thumb">
+      <span class="badge">{% include publication-venue.html publication=publication %}</span>
+      {% if publication.demo %}
+        {% assign demo_path = '/assets/publication-demos/' | append: publication.demo %}
+        {% assign video_src = demo_path | append: '.mp4' | relative_url %}
+        <video class="paper-demo" controls playsinline preload="none"
+               poster="{{ demo_path | append: '.webp' | relative_url }}"
+               aria-label="{{ publication.title | split: ':' | first | escape }} demo">
+          <source src="{{ video_src }}" type="video/mp4">
+          <a href="{{ video_src }}">Watch the demo video</a>
+        </video>
+      {% elsif publication.image %}
+        {% assign image_src = publication.image %}
+        {% unless image_src contains '://' %}{% assign image_src = image_src | relative_url %}{% endunless %}
+        <img src="{{ image_src }}" alt="{{ publication.title | escape }} overview" loading="lazy">
+      {% endif %}
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <h3 class="paper-box-title">
+      {% if title_url %}<a href="{{ title_url }}" target="_blank" rel="noopener">{{ publication.title | escape }}</a>{% else %}{{ publication.title | escape }}{% endif %}
+    </h3>
+    {% include publication-badges.html publication=publication %}
+    <p class="paper-box-authors">{{ publication.authors | markdownify | strip | replace: '<p>', '' | replace: '</p>', '' }}</p>
+  </div>
+</article>

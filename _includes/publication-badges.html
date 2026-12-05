@@ -22,8 +22,9 @@
       </a>
     {% endif %}
     {% if publication.dataset_url %}
+      {% assign dataset_label = publication.dataset_label | default: 'Dataset' %}
       <a href="{{ publication.dataset_url }}" target="_blank" rel="noopener">
-        <img src="https://img.shields.io/badge/Dataset-I--Dancers-0F766E?style=flat-square" alt="I-Dancers Dataset">
+        <img src="https://img.shields.io/badge/Dataset-{{ dataset_label | replace: '-', '--' | url_encode }}-0F766E?style=flat-square" alt="{{ dataset_label | escape }} Dataset">
       </a>
     {% endif %}
   </div>
