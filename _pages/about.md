@@ -32,7 +32,7 @@ I am a third-year PhD student in the Department of Computer Science at The Unive
 Beyond research, I am also a game developer and a Popping dancer.
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 **[InterCoach](https://xulongt.github.io/)** was conditionally accepted to IEEE VR 2027.
+- *2026.12*: &nbsp;🎉🎉 **[InterCoach](https://xulongt.github.io/intercoach-project-page/)** was conditionally accepted to IEEE VR 2027.
 - *2026.10*: &nbsp;🔬🔬 I joined Sony's **[Creative AI Lab](https://sony.github.io/creativeai/)** as a Research Intern, working with **[Dongseok Shim](https://dsshim0125.github.io/)** and **[Takashi Shibuya](https://yahshibu.github.io/)**.
 - *2026.08*: &nbsp;🎉🎉 **[MATHDance](https://arxiv.org/abs/2505.14222)** was accepted at ACM Multimedia Workshop 2026.
 - *2026.07*: &nbsp;🎉🎉 **[CustomDance](https://xulongt.github.io/customdance-project-page/)** was accepted to SIGGRAPH Asia 2026.
