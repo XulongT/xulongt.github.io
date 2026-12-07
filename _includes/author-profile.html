@@ -37,9 +37,6 @@
        {% if author.researchgate %}
         <li><a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
       {% endif %}
-      {% if author.twitter %}
-        <li><a href="https://x.com/{{ author.twitter | escape }}" title="@{{ author.twitter | escape }} on X">{% include icons/x.svg %} X</a></li>
-      {% endif %}
       {% if author.facebook %}
         <li><a href="https://www.facebook.com/{{ author.facebook }}"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
       {% endif %}
@@ -117,7 +114,10 @@
       {% endif %}
       {% if author.wikipedia %}
         <li><a href="https://en.wikipedia.org/wiki/User:{{ author.wikipedia }}"><i class="fab fa-fw fa-wikipedia-w" aria-hidden="true"></i> Wikipedia</a></li>
-{% endif %}
+      {% endif %}
+      {% if author.twitter %}
+        <li><a href="https://x.com/{{ author.twitter | escape }}" aria-label="@{{ author.twitter | escape }} on X" title="X">{% include icons/x.svg %} @{{ author.twitter | escape }}</a></li>
+      {% endif %}
     </ul>
       <div class="author__urls_sm">
       {% if author.uri %}
@@ -131,9 +131,6 @@
       {% endif %}
        {% if author.researchgate %}
         <a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.twitter %}
-        <a href="https://x.com/{{ author.twitter | escape }}" aria-label="X: @{{ author.twitter | escape }}" title="@{{ author.twitter | escape }} on X">{% include icons/x.svg %}</a>
       {% endif %}
       {% if author.facebook %}
         <a href="https://www.facebook.com/{{ author.facebook }}"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i></a>
@@ -212,6 +209,9 @@
       {% endif %}
       {% if author.wikipedia %}
         <a href="https://en.wikipedia.org/wiki/User:{{ author.wikipedia }}"><i class="fab fa-fw fa-wikipedia-w" aria-hidden="true"></i></a>
+      {% endif %}
+      {% if author.twitter %}
+        <a href="https://x.com/{{ author.twitter | escape }}" aria-label="@{{ author.twitter | escape }} on X" title="@{{ author.twitter | escape }} on X">{% include icons/x.svg %}</a>
       {% endif %}
     </div>
   </div>
