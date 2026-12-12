@@ -62,7 +62,6 @@
   demo: "intercoach"
   demo_caption:
     text: "Multi-Agent Interactive Motor Skill Training"
-  status: "Conditionally Accepted"
   title_url: "https://xulongt.github.io/intercoach-project-page/"
   authors: "<strong>Xulong Tang</strong>, Kaixing Yang, Difan Jia, Balakrishnan Prabhakaran, and Rawan Alghofaili"
   venue: "IEEE VR"

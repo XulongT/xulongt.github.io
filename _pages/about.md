@@ -27,7 +27,7 @@ I expect to receive my PhD in 2027.12 and am seeking **Research Intern (Summer 2
 **Research Interests**: 
 - Digital Human
 - 3D Motion Generation
-- Human-Centered Interactive Systems
+- Human-Centered AI
 - Extended Reality
 
 Beyond research, I am also a game developer and a Popping dancer.
