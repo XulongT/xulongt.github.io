@@ -54,6 +54,7 @@
   demo_caption:
     text: "Multi-Agent In-Situ Fitness Training"
   image: "/images/publications/R3Coach.webp"
+  paper_url: "https://arxiv.org/pdf/2612.17565"
   project_url: "https://xulongt.github.io/r3coach-project-page/"
   code_url: "https://github.com/XulongT/R3Coach"
 
