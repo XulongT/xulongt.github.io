@@ -113,13 +113,13 @@
   .demo-heading {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 0.5rem;
   }
 
   .demo-toggle {
     display: inline-grid;
     flex: none;
+    margin-left: auto;
     place-items: center;
     width: 2rem;
     height: 2rem;

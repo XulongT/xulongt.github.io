@@ -1,6 +1,14 @@
 {% assign publication_catalog = include.publications | default: site.data.publications %}
-{% assign under_review = publication_catalog | where: 'status', 'Under Review' %}
-{% assign ordered_publications = publication_catalog | where_exp: 'paper', 'paper.status != "Under Review"' | concat: under_review %}
+{% assign published = '' | split: '' %}
+{% assign other_work = '' | split: '' %}
+{% for paper in publication_catalog %}
+  {% if paper.status == 'Under Review' or paper.venue == nil %}
+    {% assign other_work = other_work | push: paper %}
+  {% else %}
+    {% assign published = published | push: paper %}
+  {% endif %}
+{% endfor %}
+{% assign ordered_publications = published | concat: other_work %}
 {% assign categories = site.data.publication_categories %}
 <div class="publications-section" data-publication-tabs>
   <div class="publication-tabs" role="tablist" aria-label="Publication categories" hidden>

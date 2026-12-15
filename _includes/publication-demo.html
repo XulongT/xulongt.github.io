@@ -5,7 +5,9 @@
 {% assign caption = demo_paper.demo_caption %}
 <div class="demo-preview{% if include.compact %} demo-preview--compact{% endif %}" data-demo-player>
   <div class="demo-heading">
-    <strong class="{% if include.compact %}other-publication-venue{% else %}badge{% endif %}">{% include publication-venue.html publication=demo_paper %}</strong>
+    {% if demo_paper.venue %}
+      <strong class="{% if include.compact %}other-publication-venue{% else %}badge{% endif %}">{% include publication-venue.html publication=demo_paper %}</strong>
+    {% endif %}
     <button class="demo-toggle" type="button" hidden
             aria-controls="demo-{{ demo_paper.demo }}" {% if include.compact %}aria-expanded="false"{% endif %}
             aria-label="Play {{ demo_name | escape }}" title="Play {{ demo_name | escape }}">
