@@ -80,7 +80,12 @@ This section is rendered by /_includes/publications.html.
 {% endcomment %}
 {% include publications.html %}
 
-# 💼 Professional Experience
+<span class="anchor" id="-professional-experience"></span>
+
+# 💼 Academic Service
+
+**Workshop Organizer**
+- [AIM-XR](https://sites.google.com/view/aimxr2027) @ *IEEE VR 2027*
 
 **Reviewer**
 - *CHI* &nbsp; (2027)
@@ -89,11 +94,3 @@ This section is rendered by /_includes/publications.html.
 - *Multimedia Systems* &nbsp; (2026)
 - *IEEE Transactions on Computers* &nbsp; (2024–2025)
 - *IEEE Virtual Reality* &nbsp; (2024–2025)
-
-**Instructor**
-- *Augmented Reality 3D User Interface Design Workshop* &nbsp; (2024)
-- *Human-Centered eXtended Reality Lab* &nbsp; (2024)
-
-**Teaching Assistant**
-- *CS4332: Introduction to Programming Video Games*  (2025)
-- *CS6331: Human-Computer Interaction*  (2024)
