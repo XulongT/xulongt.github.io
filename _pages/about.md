@@ -89,8 +89,9 @@ This section is rendered by /_includes/publications.html.
 
 **Reviewer**
 - *CHI* &nbsp; (2027)
-- *CVPR* &nbsp; (2025–2026)
+- *CVPR* &nbsp; (2025–2027)
 - *ECCV* &nbsp; (2026)
 - *Multimedia Systems* &nbsp; (2026)
+- *IEEE Transactions on Visualization and Computer Graphics* &nbsp; (2026)
 - *IEEE Transactions on Computers* &nbsp; (2024–2025)
 - *IEEE Virtual Reality* &nbsp; (2024–2025)
